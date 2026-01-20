@@ -1,0 +1,6 @@
+roguelike
+scores.txt
+*.o
+*.obj
+*.exe
+*.out
